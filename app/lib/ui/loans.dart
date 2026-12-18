@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import 'package:quickbucks_domain/quickbucks_domain.dart' as domain;
 
@@ -887,10 +887,8 @@ class _SaturdayLoansScreenState extends State<SaturdayLoansScreen> {
               children: [
                 Expanded(
                   flex: 3,
-                  // B5: DropdownButtonFormField.value may be deprecated in
-                  // future Flutter versions — revisit when upgrading past 3.44.
                   child: DropdownButtonFormField<Member>(
-                    value: e.member,
+                    initialValue: e.member,
                     decoration: const InputDecoration(labelText: 'Who?'),
                     items: [
                       for (final m in app.members)
