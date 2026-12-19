@@ -102,3 +102,11 @@ The most important milestone. Pure Dart, zero UI → `packages/quickbucks_domain
 - ☑ Overdue loans stay pinned at the top of "To pay"
 - ☑ 3-button navigation bar support (owner's mother's phone): bottom sheets and buttons padded so the system bar never covers them (payment sheet, members sheet, PIN sheet)
 - ☑ New golden: loans_paid.png; tab labels use theme fonts so goldens render correctly
+
+## Website recovery help (2026-12-19)
+- ☑ Static, backend-independent backup guidance and honest website limits
+- ☐ Deploy/domain approval and live verification (separate from this code change)
+
+## Website recovery help (2026-12-19)
+- ☑ Static, backend-independent backup guidance and honest website limits
+- ☐ Deploy/domain approval and live verification (separate from this code change)
