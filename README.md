@@ -37,3 +37,13 @@ proportion to multipliers, minus whatever each member still owes. USD only.
 3. **Every rule in SPEC.md has a unit test** before it ships.
 4. The treasurer records everything **manually** — the app prompts and verifies,
    it never silently invents transactions.
+
+## Website recovery notice
+
+`site/` contains a static backup-help notice, **not** a browser version of the
+ledger. See [hosting settings and verification](docs/WEBSITE_RECOVERY.md).
+
+## Website recovery notice
+
+`site/` contains a static backup-help notice, **not** a browser version of the
+ledger. See [hosting settings and verification](docs/WEBSITE_RECOVERY.md).
